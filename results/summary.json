@@ -1,0 +1,277 @@
+{
+ "by_scenario": [
+  {
+   "scenario": "RGA pessimistic",
+   "cut": 0.01,
+   "term45": -0.005987368005824334,
+   "annuity65": 0.0015286098157580863
+  },
+  {
+   "scenario": "Swiss Re pessimistic",
+   "cut": 0.023,
+   "term45": -0.013774719289480597,
+   "annuity65": 0.003536628841237288
+  },
+  {
+   "scenario": "RGA central",
+   "cut": 0.035,
+   "term45": -0.020966830822055194,
+   "annuity65": 0.005411546213092144
+  },
+  {
+   "scenario": "Swiss Re baseline",
+   "cut": 0.04,
+   "term45": -0.023964617452066572,
+   "annuity65": 0.0061989305332046385
+  },
+  {
+   "scenario": "Swiss Re optimistic",
+   "cut": 0.064,
+   "term45": -0.038362788104171486,
+   "annuity65": 0.010030241620432312
+  },
+  {
+   "scenario": "RGA optimistic",
+   "cut": 0.088,
+   "term45": -0.0527755260421332,
+   "annuity65": 0.013950445322057137
+  }
+ ],
+ "central": {
+  "35": {
+   "term_premium_base": 1391.908785624079,
+   "term_premium": 1363.9308309694209,
+   "term_premium_change": -0.02010042248717747,
+   "annuity_base": 180428.56368745043,
+   "annuity": 180860.71509146615,
+   "annuity_change": 0.002395138525651097,
+   "annuity_from_65_base": 24345.249865904774,
+   "annuity_from_65": 24668.89418474743,
+   "annuity_from_65_change": 0.013293941143562416,
+   "life_expectancy_base": 45.17954470852597,
+   "life_expectancy": 45.53143234133145,
+   "life_expectancy_change": 0.007788649378289936
+  },
+  "45": {
+   "term_premium_base": 2699.238714767432,
+   "term_premium": 2642.6442332865618,
+   "term_premium_change": -0.020966830822055194,
+   "annuity_base": 166826.8080086551,
+   "annuity": 167378.0524640796,
+   "annuity_change": 0.003304291810198201,
+   "annuity_from_65_base": 40577.42567386408,
+   "annuity_from_65": 41058.51560270604,
+   "annuity_from_65_change": 0.011856097838947477,
+   "life_expectancy_base": 36.11310322135031,
+   "life_expectancy": 36.429768009214214,
+   "life_expectancy_change": 0.008768695005880733
+  },
+  "55": {
+   "term_premium_base": 5678.574916591471,
+   "term_premium": 5564.330839662991,
+   "term_premium_change": -0.020118441441123847,
+   "annuity_base": 147420.7230264683,
+   "annuity": 148065.98711615874,
+   "annuity_change": 0.004377024318179323,
+   "annuity_from_65_base": 68803.84493541255,
+   "annuity_from_65": 69428.33773997817,
+   "annuity_from_65_change": 0.009076423056761485,
+   "life_expectancy_base": 27.37046437046169,
+   "life_expectancy": 27.635813773551305,
+   "life_expectancy_change": 0.009694735153122913
+  },
+  "65": {
+   "term_premium_base": 12558.122832163914,
+   "term_premium": 12321.148830473398,
+   "term_premium_change": -0.01887017708439498,
+   "annuity_base": 122490.26564897972,
+   "annuity": 123153.12738219311,
+   "annuity_change": 0.005411546213092144,
+   "annuity_from_65_base": 122490.26564897972,
+   "annuity_from_65": 123153.12738219311,
+   "annuity_from_65_change": 0.005411546213092144,
+   "life_expectancy_base": 19.389964133811254,
+   "life_expectancy": 19.58909729351701,
+   "life_expectancy_change": 0.010269908615174739
+  }
+ },
+ "in_force": {
+  "term45_gain_per_policy": 713.3977651478599,
+  "term45_gain_pct_of_claims": 0.020981650173180766,
+  "annuity65_loss_per_policy": 662.8617332133872,
+  "term_policies_to_offset_one_annuity": 0.9291614939051589,
+  "annuity65_matching_rate_rise": 0.0006564839425359792
+ },
+ "sensitivity": [
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Interest rate",
+   "value": 0.03,
+   "price": 2825.215746362488,
+   "price_vs_central": 0.06908667870471108,
+   "drug_effect": -0.022038731985732696
+  },
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Interest rate",
+   "value": 0.07,
+   "price": 2476.885625692651,
+   "price_vs_central": -0.06272452625519054,
+   "drug_effect": -0.019897445031850758
+  },
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Mortality cut by 2045",
+   "value": 0.01,
+   "price": 2683.077379246551,
+   "price_vs_central": 0.015300260795871212,
+   "drug_effect": -0.005987368005824334
+  },
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Mortality cut by 2045",
+   "value": 0.088,
+   "price": 2556.7849716822893,
+   "price_vs_central": -0.0324899055736656,
+   "drug_effect": -0.0527755260421332
+  },
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Adherence multiplier",
+   "value": 0.5,
+   "price": 2670.9519075810767,
+   "price_vs_central": 0.010711874847909364,
+   "drug_effect": -0.010479550041868957
+  },
+  {
+   "product": "term_premium",
+   "age": 45,
+   "input": "Adherence multiplier",
+   "value": 1.5,
+   "price": 2614.315677199943,
+   "price_vs_central": -0.010719776703119632,
+   "drug_effect": -0.03146184778059036
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Interest rate",
+   "value": 0.03,
+   "price": 146882.9751194051,
+   "price_vs_central": 0.19268570958469322,
+   "drug_effect": 0.006908174697071612
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Interest rate",
+   "value": 0.07,
+   "price": 105523.44786551734,
+   "price_vs_central": -0.14315251176662258,
+   "drug_effect": 0.004262884676431211
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Mortality cut by 2045",
+   "value": 0.01,
+   "price": 122677.50547138556,
+   "price_vs_central": -0.003862036806678071,
+   "drug_effect": 0.0015286098157580863
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Mortality cut by 2045",
+   "value": 0.088,
+   "price": 124199.05940240007,
+   "price_vs_central": 0.008492939176128367,
+   "drug_effect": 0.013950445322057137
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Adherence multiplier",
+   "value": 0.5,
+   "price": 122819.05127000333,
+   "price_vs_central": -0.002712688823183651,
+   "drug_effect": 0.0026841775489800934
+  },
+  {
+   "product": "annuity",
+   "age": 65,
+   "input": "Adherence multiplier",
+   "value": 1.5,
+   "price": 123492.67338720047,
+   "price_vs_central": 0.0027571042021012904,
+   "drug_effect": 0.008183570611997482
+  }
+ ],
+ "alternatives": [
+  {
+   "case": "Central: 3.5% by 2045, same at every age",
+   "level_2045": 0.035,
+   "annuity": 0.005411546213092144,
+   "term_premium": -0.020966830822055194
+  },
+  {
+   "case": "Cut again for quitters (double-counts)",
+   "level_2045": 0.012320000000000001,
+   "annuity": 0.0018852248348562028,
+   "term_premium": -0.007376797993250306
+  },
+  {
+   "case": "RGA's age pattern",
+   "level_2045": 0.035,
+   "annuity": 0.004322901802949142,
+   "term_premium": -0.029186147336695556
+  },
+  {
+   "case": "Swiss Re baseline, read as level in 2045",
+   "level_2045": 0.04,
+   "annuity": 0.0061989305332046385,
+   "term_premium": -0.023964617452066572
+  },
+  {
+   "case": "Swiss Re baseline, read as share of all deaths 2025-45",
+   "level_2045": 0.0761904761904762,
+   "annuity": 0.012010079392159811,
+   "term_premium": -0.045681722548821635
+  }
+ ],
+ "insured": [
+  {
+   "product": "Annuity, age 65",
+   "table": "2012 IAM basic (annuity buyers)",
+   "base": 134118.78693245506,
+   "central": 134768.1290206869,
+   "change": 0.00484154459702113
+  },
+  {
+   "product": "Annuity, age 65",
+   "table": "SSA 2023 (general population)",
+   "base": 122490.26564897972,
+   "central": 123153.12738219311,
+   "change": 0.005411546213092144
+  },
+  {
+   "product": "Term, age 45",
+   "table": "2015 VBT (insured lives)",
+   "base": 1121.243971301493,
+   "central": 1094.047059171836,
+   "change": -0.024256016376246747
+  },
+  {
+   "product": "Term, age 45",
+   "table": "SSA 2023 (general population)",
+   "base": 2699.238714767432,
+   "central": 2642.6442332865618,
+   "change": -0.020966830822055194
+  }
+ ]
+}

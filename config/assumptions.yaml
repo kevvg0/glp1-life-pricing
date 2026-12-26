@@ -1,0 +1,42 @@
+# Every assumption in one place. "judgment" marks a choice of mine, not a published number.
+pricing:
+  interest: 0.05            # judgment: flat valuation rate, varied from 3% to 7%
+  issue_year: 2027          # judgment: policies priced for sale next year
+  term_years: 20
+  term_benefit: 500000
+  annuity_income: 10000     # a year, paid at the start of each year for life
+  ages: [35, 45, 55, 65]
+
+ramp:
+  start_year: 2025          # RGA and Swiss Re both model 20 years to 2045
+  target_year: 2045
+  after_target: hold        # judgment: the cut neither grows nor fades after 2045
+
+# Percentage cut in US general-population death rates reached in 2045.
+scenarios:
+  - {name: RGA pessimistic,      cut: 0.010, source: RGA}
+  - {name: Swiss Re pessimistic, cut: 0.023, source: Swiss Re}
+  - {name: RGA central,          cut: 0.035, source: RGA}
+  - {name: Swiss Re baseline,    cut: 0.040, source: Swiss Re}
+  - {name: Swiss Re optimistic,  cut: 0.064, source: Swiss Re}
+  - {name: RGA optimistic,       cut: 0.088, source: RGA}
+central: RGA central
+
+# RGA report, table 7, US column (central scenario, cut by 2045 by age band)
+rga_central_by_age:
+  - {from: 20, to: 44, cut: 0.035}
+  - {from: 45, to: 59, cut: 0.051}
+  - {from: 60, to: 74, cut: 0.046}
+  - {from: 75, to: 84, cut: 0.026}
+  - {from: 85, to: 119, cut: 0.018}
+
+# Multiplier on the published cut. The published scenarios already include people quitting.
+adherence:
+  central: 1.0
+  low: 0.5                  # judgment: half the benefit the reinsurer expects
+  high: 1.5                 # judgment: cheaper pills keep more people on treatment
+  one_year_persistence: 0.352   # Rodriguez 2025: 64.8% without diabetes stop within a year
+
+sensitivity:
+  interest: [0.03, 0.07]
+  cut: [0.010, 0.088]

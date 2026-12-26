@@ -1,0 +1,27 @@
+[project]
+name = "glp1-life-pricing"
+version = "0.1.0"
+description = "Term life and annuity pricing under GLP-1 mortality scenarios"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "pymort>=2.0.1",
+    "pyyaml>=6.0.5",
+    "streamlit>=1.69.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.18.0",
+    "nbformat>=5.11.1",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

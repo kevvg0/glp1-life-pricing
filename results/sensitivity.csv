@@ -1,0 +1,13 @@
+product,age,input,value,price,price_vs_central,drug_effect
+term_premium,45,Interest rate,0.030000,2825.215746,0.069087,-0.022039
+term_premium,45,Interest rate,0.070000,2476.885626,-0.062725,-0.019897
+term_premium,45,Mortality cut by 2045,0.010000,2683.077379,0.015300,-0.005987
+term_premium,45,Mortality cut by 2045,0.088000,2556.784972,-0.032490,-0.052776
+term_premium,45,Adherence multiplier,0.500000,2670.951908,0.010712,-0.010480
+term_premium,45,Adherence multiplier,1.500000,2614.315677,-0.010720,-0.031462
+annuity,65,Interest rate,0.030000,146882.975119,0.192686,0.006908
+annuity,65,Interest rate,0.070000,105523.447866,-0.143153,0.004263
+annuity,65,Mortality cut by 2045,0.010000,122677.505471,-0.003862,0.001529
+annuity,65,Mortality cut by 2045,0.088000,124199.059402,0.008493,0.013950
+annuity,65,Adherence multiplier,0.500000,122819.051270,-0.002713,0.002684
+annuity,65,Adherence multiplier,1.500000,123492.673387,0.002757,0.008184

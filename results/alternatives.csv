@@ -1,0 +1,6 @@
+case,level_2045,annuity,term_premium
+"Central: 3.5% by 2045, same at every age",0.035000,0.005412,-0.020967
+Cut again for quitters (double-counts),0.012320,0.001885,-0.007377
+RGA's age pattern,0.035000,0.004323,-0.029186
+"Swiss Re baseline, read as level in 2045",0.040000,0.006199,-0.023965
+"Swiss Re baseline, read as share of all deaths 2025-45",0.076190,0.012010,-0.045682
